@@ -1,0 +1,11 @@
+{
+    "scope": "x_1234_report_a_sa",
+    "scopeId": "8c6f6c77959113107f4463f499be376b",
+    "name": "Report a Safety Issue",
+    "tsconfigPath": "./src/server/tsconfig.json",
+    "licensing": {
+        "enforceLicense": "none"
+    },
+    "description": "See something, report something – be safe!",
+    "ideCreated": "IDE"
+}
